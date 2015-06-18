@@ -5,8 +5,10 @@
 2. ImageMagick
 
 `
-    $ apt-get install libmagickwand-dev libmagickcore-dev libzbar-dev
+    $ apt-get install php5-dev php5-imagick libmagickwand-dev libmagickcore-dev libzbar-dev
 `
+
+Imagick support builds in Ubuntu 14.04 but not on 12.04. 
 
 ##Build
 
